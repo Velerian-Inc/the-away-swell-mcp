@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.theawayswell/trips",
+  "title": "The Away Swell — True All-In Trip Planner",
+  "description": "True all-in trip math, beach deals & live event city breaks across 72 US, Europe & GCC hubs.",
+  "websiteUrl": "https://theawayswell.com/about",
+  "repository": {
+    "url": "https://github.com/Velerian-Inc/the-away-swell-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://theawayswell.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://theawayswell.com/api/mcp"
+    }
+  ]
+}
