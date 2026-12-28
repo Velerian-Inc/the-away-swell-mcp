@@ -1,5 +1,9 @@
 # The Away Swell — Remote MCP Server (`com.theawayswell/trips`)
 
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.theawayswell%2Ftrips-0B6E66?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=theawayswell)
+[![The Away Swell MCP connector](https://glama.ai/mcp/connectors/com.theawayswell/trips/badges/score.svg)](https://glama.ai/mcp/connectors/com.theawayswell/trips)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=The%20Away%20Swell&connectorUrl=https%3A%2F%2Ftheawayswell.com%2Fapi%2Fmcp)
+
 Free, zero-authentication **Streamable HTTP** Model Context Protocol (MCP) server for **true all-in trip math**, all-inclusive beach deals, European gateways, multi-city rail/open-jaw itineraries, and live event-driven city breaks across **72 US, Caribbean/Mexico, Hawaii, Europe & Arabian Gulf destinations**.
 
 Built and operated by **[Velerian, PBC](https://velerian.ai)** — sister product to **[The Local Swell](https://thelocalswell.com)** (`com.thelocalswell/events`).
@@ -47,3 +51,7 @@ Import schema URL directly in ChatGPT GPT Builder → **Create new action** → 
 - **Safety & FX:** Live US State Department Travel Advisories + live USD FX rates
 - **Local Events:** Live verified events synced from [The Local Swell](https://thelocalswell.com) across 42 metros
 - **Deterministic Rules (`T01–T06`):** Exact 10-line ledger sum verification, automatic All-Inclusive meal deduplication (`T04`), and strict freshness labeling.
+
+## Inspect & Test Online (Glama MCP Inspector)
+
+Browse all 8 tool schemas, check endpoint health & Tool Definition Quality Score (Grade A), or test live queries in your browser via **[Glama MCP Connector & Inspector](https://glama.ai/mcp/connectors/com.theawayswell/trips)**.
